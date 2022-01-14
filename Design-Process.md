@@ -182,4 +182,5 @@ In addition to this, we went back to the school again to test it out with the ki
 Our application **Atom**, that is designed for school kids to learn the periodic table in a more efficient way. This would also help them prepare them for their examinations. Our deliverables include a deck of cards custom designed baked on the coloured levels of the periodic tables that kids followed in their curriculum. 
 The user can open the application and scan any card to see the detailed 3D structure of an element. In addition to that, as mentioned earlier we also have some gamified approach for energy level configuration and formation of inert gasses.
 
+[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/app-screenshots.png|alt=Design-Process]]
 
