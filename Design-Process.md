@@ -133,3 +133,17 @@ _**26- OxInertSubmitHandler**_: a class that checks that the student has configu
 
 _**27- OxSubmitHandler**_: a class that checks that the student has built the energy level structure of the Oxygen atom correctly in the ENERGY LEVEL game.
 
+## Phase 4: Testing
+
+We tested our initial game with some of our colleagues. We had an open-ended questionnaire to ask for their views and also asked them to fill a short UEQ. We had 6 participants with a mix of both males and females.
+
+The result of the UEQ is as follows: 
+
+In addition to this, we went back to the school again to test it out with the kids on how they felt using our application ATOM. We also had prepared a System usability scale questionnaire to capture their responses.  
+
+## Phase 5: Deliver & Listen
+
+Our application **Atom**, that is designed for school kids to learn the periodic table in a more efficient way. This would also help them prepare them for their examinations. Our deliverables include a deck of cards custom designed baked on the coloured levels of the periodic tables that kids followed in their curriculum. 
+The user can open the application and scan any card to see the detailed 3D structure of an element. In addition to that, as mentioned earlier we also have some gamified approach for energy level configuration and formation of inert gasses.
+
+
