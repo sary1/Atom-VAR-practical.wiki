@@ -41,11 +41,15 @@ When the compound is formed, the user gets to visualize and interact with the mo
 
 Finally when we went to the school to interact with the teacher and the students, we got a lot of useful insights. The students seemed to be interested a lot. They discussed their likes and dislikes about chemistry. Then we also asked them about their learning and understanding approach to a periodic table. Got to know about their pain points as well. We also witnessed **Ms. Marianne Schall**, teaching the kids about inert gasses, atomic structure of the elements, etc. The way she taught was different from what we assumed. She followed a different approach for understanding the energy levels. Also the kids had a pamphlet of a periodic table which was color coded and helped them in understanding the periodic table better. 
 
+[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/define1.png|alt=Design-Process]]
+
 Based on the insights we gathered in this session, we decided to modify our approach so that it would properly align with what the students are being taught and be beneficial for them at the same time. Although a VR based approach would be more enjoyable, we had a limitation here. VR headsets are more expensive. Apart from this, the development for this application would require a complex technological scale up. Given the nature of the learning and the context of usage we decided to go with AR to keep the application light for both the students and the teacher. Even if we do it in virtual reality all the students would not be able to access it and also getting a VR headset just for the purpose of learning didn’t make any sense. To overcome this we thought of switching to Augmented Reality. This approach had a lot of advantages as compared to Virtual Reality. Almost every student has a smartphone at their home. They can even practice at home. Buying something new was not required. Just downloading an application would get them access to enjoy this way of learning the periodic table. 
 
 ## Phase 3: Design
 
 ### Flow & Mindmap
+
+[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/mindmap.png|alt=Design-Process]]
 
 ### User Personas
 
@@ -54,11 +58,22 @@ The session really helped us understand them, their pain points, expectations, b
 
 ### Moodboard 
 
+[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/moodboard.png|alt=Design-Process]]
+
 ### Branding
+
+[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/branding1.png|alt=Design-Process]]
+[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/branding2.png|alt=Design-Process]]
 
 ### User Interface & Visual Design
 
+[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/ui1.png|alt=Design-Process]]
+[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/ui2.png|alt=Design-Process]]
+[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/ui3.png|alt=Design-Process]]
+
 ### Card Design
+
+[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/carddesign.png|alt=Design-Process]]
 
 ## Phase 4: Development 
 
