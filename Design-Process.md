@@ -85,8 +85,11 @@ The session really helped us understand them, their pain points, expectations, b
 ### Softwares
 
 _**3DS MAX**_: for modeling the atomic structure, energy levels, electrons, protons, and combinations.
+
 _**UNITY**_: as a game engine that hosts all models, audios, scripts, UI components, etc.
+
 _**C#**_: as a programming language to add the logic for all required interactions.
+
 _**VUFORIA**_: for augmented reality development.
 
 ### Features
