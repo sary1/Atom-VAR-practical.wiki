@@ -17,7 +17,7 @@ There are 118 elements in the periodic table. Higher secondary students have to 
 
 Our idea is to design an interactive way to visualise the periodic table of elements and their atomic structure in Virtual Reality. The atomic structure of each element will be modelled in 3D. The idea is to show these atomic structures in a life size scale and also probably walk around the model and interact with it. The 3d atomic structures would look like the example shown below.
 
-![](images/atom.JPG)
+![](./images/atom.JPG)
 
 As an extension to this idea we have plans to add extra gamification features in addition to the visualisation.
 Some other features such as :
