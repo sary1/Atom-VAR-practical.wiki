@@ -67,6 +67,8 @@ The session really helped us understand them, their pain points, expectations, b
 
 ### Branding
 
+The visual design has been kept minimal and clean. The visual identity of the application and its colours has been extended to the icon design, screen design and even the design system of the cards.  All this makes the design system coherent and feel like a whole.
+
 [[https://github.com/sary1/Atom-VAR-practical/blob/main/images/branding1.png|alt=Design-Process]]
 [[https://github.com/sary1/Atom-VAR-practical/blob/main/images/branding2.png|alt=Design-Process]]
 
@@ -77,6 +79,8 @@ The session really helped us understand them, their pain points, expectations, b
 [[https://github.com/sary1/Atom-VAR-practical/blob/main/images/ui3.png|alt=Design-Process]]
 
 ### Card Design
+
+Since this is a marker based AR application, we needed a good recognizable marker design. After going through quite a few iterations, we decided to make a custom typeface with sharp edges and custom patterns on the cards for better recognition by Vuforia. The colour coding of the cards is inspired from colours used in the periodic table taught in the school.
 
 [[https://github.com/sary1/Atom-VAR-practical/blob/main/images/carddesign.png|alt=Design-Process]]
 
