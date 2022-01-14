@@ -31,8 +31,8 @@ The outcome of the project would be an attempt to make chemistry a bit more inte
 
 ## Team Members
 
-* Sary Elmelegy: Development 
 * Robins Mathew: Design
+* Sary Elmelegy: Development 
 * Bimalesh Sahoo: Usability Testing 
 
 
