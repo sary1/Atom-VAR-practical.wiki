@@ -1,7 +1,7 @@
 # Design Process
 **Double Diamond Design Thinking**
 
-[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/Design Process.PNG|alt=Design-Process]]
+[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/DesignProcess.PNG|alt=Design-Process]]
 
 Double Diamond is the name of a design process model popularized by the British Design Council in 2005, and adapted from the divergence-convergence model proposed in 1996 by Hungarian-American linguist Béla H. Bánáthy. The two diamonds represent a process of exploring an issue more widely or deeply (divergent thinking) and then taking focused action (convergent thinking). It suggests that the design process should have four phases:
 * Discover: Understand the issue rather than merely assuming it. It involves speaking to and spending time with people who are affected by the issues.
