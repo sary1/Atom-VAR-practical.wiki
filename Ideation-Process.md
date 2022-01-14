@@ -10,7 +10,7 @@ There are 118 elements in the periodic table. Higher secondary  students have to
 
 Our idea is to design an interactive way to visualise the periodic table of elements and their atomic structure in Augmented Reality. The atomic structure of each element is modelled in 3D. The idea is to show these atomic structures in a proper size scale and also probably walk around the model and interact with it. The 3d atomic structures would look like the example shown below.
 
-[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/atom.JPG|alt=octocat]]
+[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/atom.JPG|alt=atom-representation]]
 
 As an extension to this idea we have plans to add extra gamification features in addition to the visualization.
 Some other features such as :
