@@ -57,7 +57,9 @@ After having an interactive session with some 9th grade students and their chemi
 The session really helped us understand them, their pain points, expectations, behaviors, etc and create user personas based on the conclusions achieved for further work to be done.
 
 [[https://github.com/sary1/Atom-VAR-practical/blob/main/images/persona1.jpeg|alt=Design-Process]]
+
 [[https://github.com/sary1/Atom-VAR-practical/blob/main/images/persona2.jpeg|alt=Design-Process]]
+
 [[https://github.com/sary1/Atom-VAR-practical/blob/main/images/persona3.jpeg|alt=Design-Process]]
 
 
