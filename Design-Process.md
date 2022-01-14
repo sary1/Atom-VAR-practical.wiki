@@ -1,4 +1,3 @@
-# Design Process
 **Double Diamond Design Thinking**
 
 [[https://github.com/sary1/Atom-VAR-practical/blob/main/images/DesignProcess.png|alt=Design-Process]]
