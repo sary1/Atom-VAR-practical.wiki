@@ -56,13 +56,11 @@ Based on the insights we gathered in this session, we decided to modify our appr
 After having an interactive session with some 9th grade students and their chemistry teacher we got a lot of information on how the periodic table is being taught and also how the students are perceiving it. This session also gave us a few innovative insights about how students prepare themselves for their exams as well. We introduced Augmented Reality to the class and conveyed what we are trying to achieve. We also demonstrated a few examples of Augmented Reality using our smartphones, the students seemed very much excited.
 The session really helped us understand them, their pain points, expectations, behaviors, etc and create user personas based on the conclusions achieved for further work to be done.
 
-![](images/persona1.jpeg)
+[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/persona1.png|alt=Design-Process]]
 
-[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/persona1.jpeg|alt=Design-Process]]
+[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/persona2.png|alt=Design-Process]]
 
-[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/persona2.jpeg|alt=Design-Process]]
-
-[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/persona3.jpeg|alt=Design-Process]]
+[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/persona3.png|alt=Design-Process]]
 
 
 ### Moodboard 
