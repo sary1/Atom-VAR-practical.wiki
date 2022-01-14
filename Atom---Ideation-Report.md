@@ -2,7 +2,7 @@
 
 ## _Virtual Reality based application to visualise and learn the periodic table_
 
-An interactive way to visualise the elements of the periodic table and their atomic structure in Virtual Reality in a chemical laboratory experience.
+An interactive way to visualise the elements of the periodic table and their atomic structure in Augmented Reality.
 
 ## Team Members
 
@@ -10,7 +10,7 @@ Sary Elmelegy, Bimalesh Sahoo, Robins Mathew
 
 ## Problem Definition
 
-Students are introduced to the periodic table of elements in the elementary school. In their earlier grades they are introduced to the categorisation of elements in the periodic table. For eg : the noble gases are on the far right column. But as they progress in higher grades, they start learning about the elements, their usage. Further in their chemistry learning they come to a point where they have to understand the elements based on their atomic structure. Each element has a unique atomic structure with a unique set of protons, neutrons and electrons. These atomic structures are taught in a 2D format using the textbook.
+Students are introduced to the periodic table of elements in elementary school. In their earlier grades they are introduced to the categorisation of elements of the periodic table. For eg : the inert gases are on the far right column. But as they progress in higher grades, they start learning about the elements, their usage. Further in their chemistry learning they come to a point where they have to understand the elements based on their atomic structure. Each element has a unique atomic structure with a unique set of protons, neutrons and electrons. These atomic structures are taught in a 2D format using the textbook.
 There are 118 elements in the periodic table. Higher secondary students have to learn elements based on the atomic structure and solve equations based on the same. This can be quite time consuming and slower to learn because everything is taught in 2D.
 
 ## Idea
