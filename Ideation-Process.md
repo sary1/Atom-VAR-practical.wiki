@@ -1,10 +1,3 @@
-## Team Members
-
-* Sary Elmelegy: Development 
-* Robins Mathew: Design
-* Bimalesh Sahoo: Usability Testing 
-
-
 ## Problem Definition
 
 Students are introduced to the periodic table of elements in the elementary school. In their earlier grades they are introduced to the categorisation of elements in the periodic table.
@@ -35,3 +28,11 @@ The outcome of the project would be an attempt to make chemistry a bit more inte
 - Software : Unity 3D, Visual Studio, 3DS Max, and Vuforia.
 - Hardware : Smartphones or Tablets.
 - Outline : We plan to interact with some students of a school, collect their feedback and come up with a first hand model. Later, test it again with the students and optimize it for better results.
+
+## Team Members
+
+* Sary Elmelegy: Development 
+* Robins Mathew: Design
+* Bimalesh Sahoo: Usability Testing 
+
+
