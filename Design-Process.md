@@ -18,13 +18,24 @@ Before going to the school we have done some research from the internet resource
  
 A prototype was created to show what we are trying to propose. Our first plan was to show the home screen which basically had a user profile screen, where the user can see their status of learning and other options to explore such as the periodic table, the leader board. In addition to that, we thought of making it a more gamified experience, so we also have a compound game feature and the pop quiz. These would help a student learn in a more gamified way.
 
+[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/discover1.png|alt=Design-Process]]
+
+
 On tapping on the periodic table option a preview of a complete periodic table appears where you can see all the elements in a 3D view. Here the user gets to pick any element.
+
+[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/discover2.png|alt=Design-Process]]
 
 When any element is selected the user gets to see the details about the element. Also the atomic structure will be visible in life size 3D. Here the user also gets to interact with the atomic structure by flipping it around and walking around it too to have a look at it in detail.
 
+[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/discover3.png|alt=Design-Process]]
+
 Apart from learning about the elements. Users can also play games to revise their learning through different interactive games. When clicked on the play compound game, it prompts the user to form a compound. Then the user has to drag the elements from the periodic table to form that compound. 
 
+[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/discover4.png|alt=Design-Process]]
+
 When the compound is formed, the user gets to visualize and interact with the molecular structure of the compound in 3D.
+
+[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/discover5.png|alt=Design-Process]]
 
 ## Phase 2: Explore & Define
 
