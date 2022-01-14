@@ -59,47 +59,77 @@ _**VUFORIA**_: for augmented reality development.
 ### Features
 
 _**SCAN CARD**_: a feature to help students get information via UI panel as well as 3D representation of the chemical element.
+
 _**ENERGY LEVEL GAME**_: a game where a student should fill energy levels (K, L, M, N) with the exact number of electrons of the scanned element as in real life. 
 Helpers: scan a card and you get a popup stating the name of the scanned element and what you should do.
 Success criteria: state the overall number of electrons for the scanned element as well as the count of electrons in all energy levels. 
 Example: Oxygen has 8 electrons distributed as 2 electrons in the first level and 6 electrons in the second.
+
 _**INERT GAS CONFIGURATION**_: a game where a student should fill energy levels (K, L, M, N) with the exact number of electrons of the nearest inert gas to the scanned element  as in real life. 
 Helpers: scan a card and you get a popup stating the name of the nearest inert gas to the scanned element and what you should do.
 Success criteria: state the overall number of electrons for the nearest inert gas to the scanned element as well as the count of electrons in all energy levels. 
 Example: Oxygen, you need to form the structure of NEON that has 10 electrons distributed as 2 electrons in the first level and 8 electrons in the second.
+
 _**MOLECULAR STRUCTURE**_: a game where a student should combine atoms that form a chemical compound. 
 Helpers: scan a compound molecule card and you get a popup stating the name of that molecule and what you should do.
 Success criteria: scan the atoms’ cards that form the desired compound with the exact number as in real life.
 Example: Water is a chemical compound that is formed by combining two Hydrogen atoms and one Oxygen atom.
+
 _**(I) INFORMATION**_: a feature that gives instructions and information about the game.
 
 ### Class Functions
 
 _**1- CameraFocusController**_: a class that resets the camera's autofocus in native apps. It solves a problem that some devices might get with the default Vuforia autofocus.
+
 _**2- MenuHandlers**_: a class that converts the menu screen into redirect options. In other words, it is responsible for redirecting the user based on his clicks on the user interface to the desired app feature.
+
 _**3- SkipToMainMenu**_: a button handler to redirect the user to the main menu screen whenever he wants from any other screen.
+
 _**4- GlobalVariables**_: a class that tracks: the total number of electrons of Oxygen, Hydrogen, Neon, and Helium atoms, the count of electrons of Oxygen, Hydrogen, Neon, and Helium that are given as inputs by the student, the current active energy level, the total number of electrons in each energy levels, the total number of electrons, and the energy levels as platform game objects for both ENERGY LEVEL and INERT GAS CONFIGURATION games.
+
 _**5- CombinationGlobalVariables**_: a class that tracks the number of Oxygen and Hydrogen atoms in the MOLECULAR STRUCTURE game. Its variables are used to check the correctness of the produced compound molecule after submission.
+
 _**6- CombinationSubmitter**_: a class that checks that the user has defined the true count of atoms to form the desired compound molecule in the MOLECULAR STRUCTURE game. It then redirects the user to either the success or failure pages.
+
 _**7- CurrentLevelLetter**_: a class that sets the letter of the active energy level. As energy levels have symbols (K, L, M, N), this class shows only the symbol of the current active one.
+
 _**8- IncreaseAtomCount**_: a button handler to increase the number of selected atoms in the MOLECULAR STRUCTURE game’s counter.
+
 _**9- DecreaseAtomCount**_: a button handler to decrease the number of selected atoms in the MOLECULAR STRUCTURE game’s counter.
+
 _**10- IncreaseLevel**_: a button handler to navigate between energy levels by going to the higher energy level in both ENERGY LEVEL and INERT GAS CONFIGURATION games.
+
 _**11- DecreaseLevel**_: a button handler to navigate between energy levels by going to the lower energy level in both ENERGY LEVEL and INERT GAS CONFIGURATION games. 
+
 _**12- ElectronRotation**_: a class that rotates the 3D representation of the atoms in the SCAN CARD game. The aim was to make it look interactive and let the student see how electrons move in 3d space.
+
 _**13- ElectronUniRotation**_: a class that rotates the 3D representation of the atoms only around Y-Axis in the MOLECULAR STRUCTURE game. The aim was to make it look interactive and let the student see how electrons move in 3d space, and at the same time see the count of electrons in the highest energy level, as it is a very important helper to decide the number of selected atoms.
+
 _**14- ElectronsCounter**_: a class that tracks the total count of electrons to display it to the user. This is very important in both ENERGY LEVEL and INERT GAS CONFIGURATION games. This counter is a visual feedback to let the user know whether he achieved the game level or not.
+
 _**15- IncreaseElectronCount**_: a button handler to increase the number of electrons in the active energy level in both ENERGY LEVEL and INERT GAS CONFIGURATION games.
+
 _**16- DecreaseElectronCount**_: a button handler to decrease the number of electrons in the active energy level in both ENERGY LEVEL and INERT GAS CONFIGURATION games.
+
 _**17- FailureHandler**_: a class that hosts all failure outputs for the 3 games. As every game has to redirect to a screen with a specific “Go Back” button, if the user wants to try the same game again. 
+
 _**18- FirstPlatformElectrons**_: a class that controls the appearance of electrons in the first energy level in both ENERGY LEVEL and INERT GAS CONFIGURATION games. It shows and hides electrons based on the electron counter of the first level.
+
 _**19- SecondPlatformElectrons**_: a class that controls the appearance of electrons in the second energy level in both ENERGY LEVEL and INERT GAS CONFIGURATION games. It shows and hides electrons based on the electron counter of the second level.
+
 _**20- ThirdPlatformElectrons**_: a class that controls the appearance of electrons in the third energy level in both ENERGY LEVEL and INERT GAS CONFIGURATION games. It shows and hides electrons based on the electron counter of the third level.
+
 _**21- FourthPlatformElectrons**_: a class that controls the appearance of electrons in the fourth energy level in both ENERGY LEVEL and INERT GAS CONFIGURATION games. It shows and hides electrons based on the electron counter of the fourth level.
+
 _**22- HyAtomsCounter**_: a class that gives visual feedback about the count of atoms selected by the user only for Hydrogen in the MOLECULAR STRUCTURE game. 
+
 _**23- HyInertSubmitHandler**_: a class that checks that the student has configured the Hydrogen atom correctly by reaching the electrons counter of Helium in the INERT GAS CONFIGURATION game.
+
 _**24- HySubmitHandler**_: a class that checks that the student has built the energy level structure of the Hydrogen atom correctly in the ENERGY LEVEL game.
+
 _**25- OxAtomsCounter**_: a class that gives visual feedback about the count of atoms selected by the user only for Oxygen in the MOLECULAR STRUCTURE game. 
+
 _**26- OxInertSubmitHandler**_: a class that checks that the student has configured the Oxygen atom correctly by reaching the electrons counter of Neon in the INERT GAS CONFIGURATION game.
+
 _**27- OxSubmitHandler**_: a class that checks that the student has built the energy level structure of the Oxygen atom correctly in the ENERGY LEVEL game.
 
