@@ -183,13 +183,13 @@ The results of the UEQ really show us promising results when it comes to the exp
 
 In addition to this, we went back to the school again to test it out with the kids on how they felt using our application **ATOM**. At first we introduced them about our user interface elements in detail followed by explaining all the features of the application by which they would be able to use it. 
 
-[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/testing-17.png|alt=Design-Process]]
+[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/testing-17.jpg|alt=Design-Process]]
 
 Then we conducted a session where we demonstrated our AR application **ATOM**. We performed and showcased all the functionalities we had in the app. Post this, we let the students try out the application with the help of cards on their own individually.
 
-[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/testing-14.png|alt=Design-Process]]
-[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/testing-15.png|alt=Design-Process]]
-[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/testing-16.png|alt=Design-Process]]
+[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/testing-14.jpg|alt=Design-Process]]
+[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/testing-15.jpg|alt=Design-Process]]
+[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/testing-16.jpg|alt=Design-Process]]
 
 
 We also had prepared a System usability scale questionnaire to capture their responses. 
