@@ -168,15 +168,43 @@ _**26- OxInertSubmitHandler**_: a class that checks that the student has configu
 
 _**27- OxSubmitHandler**_: a class that checks that the student has built the energy level structure of the Oxygen atom correctly in the ENERGY LEVEL game.
 
-## Phase 4: Testing
+## Phase 5: Testing
 
-We tested our initial game with some of our colleagues. We had an open-ended questionnaire to ask for their views and also asked them to fill a short UEQ. We had 6 participants with a mix of both males and females.
+We tested our initial game with some of our colleagues. We had an open-ended questionnaire to ask for their views and also asked them to fill a short UEQ. We had a mix of both male and female participants.
 
 The result of the UEQ is as follows: 
 
-In addition to this, we went back to the school again to test it out with the kids on how they felt using our application ATOM. We also had prepared a System usability scale questionnaire to capture their responses.  
+[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/testing-11.png|alt=Design-Process]]
+[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/testing-12.png|alt=Design-Process]]
 
-## Phase 5: Deliver & Listen
+The results of the UEQ really show us promising results when it comes to the experience. Both the Pragmatic as well as the Hedonic qualities were appreciated.
+
+[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/testing-13.png|alt=Design-Process]]
+
+In addition to this, we went back to the school again to test it out with the kids on how they felt using our application **ATOM**. We also had prepared a System usability scale questionnaire to capture their responses. 
+
+[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/testing-1.png|alt=Design-Process]]
+[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/testing-2.png|alt=Design-Process]]
+[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/testing-3.png|alt=Design-Process]]
+[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/testing-4.png|alt=Design-Process]]
+[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/testing-5.png|alt=Design-Process]]
+[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/testing-6.png|alt=Design-Process]]
+[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/testing-7.png|alt=Design-Process]]
+[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/testing-8.png|alt=Design-Process]]
+[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/testing-9.png|alt=Design-Process]]
+[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/testing-10.png|alt=Design-Process]]
+
+Also we got some additional qualitative feedback from the students and the teacher at the school :
+
+It was difficult to hold the camera all the time.
+It would be easier if the information & pictures are seen besides the card.
+It was quite easy to learn and was playful at the same time.
+Implement a QR code in addition as the camera detects QR code faster.`
+
+
+
+
+## Phase 6: Deliver & Listen
 
 Our application **Atom**, that is designed for school kids to learn the periodic table in a more efficient way. This would also help them prepare them for their examinations. Our deliverables include a deck of cards custom designed baked on the coloured levels of the periodic tables that kids followed in their curriculum. 
 The user can open the application and scan any card to see the detailed 3D structure of an element. In addition to that, as mentioned earlier we also have some gamified approach for energy level configuration and formation of inert gasses.
