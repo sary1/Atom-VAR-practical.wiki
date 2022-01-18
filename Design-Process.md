@@ -191,6 +191,13 @@ Then we conducted a session where we demonstrated our AR application **ATOM**. W
 [[https://github.com/sary1/Atom-VAR-practical/blob/main/images/testing-15.jpg|alt=Design-Process]]
 [[https://github.com/sary1/Atom-VAR-practical/blob/main/images/testing-16.jpg|alt=Design-Process]]
 
+This time we achieved better results, as we were testing it with our target audience. The kids really enjoyed the implementation of the card scanning. 
+
+[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/testing-18.PNG|alt=Design-Process]]
+
+They were also able to navigate better and needed almost no help in understanding the application. They liked the user interface as well. And yes the sound implementation was useful.
+
+[[https://github.com/sary1/Atom-VAR-practical/blob/main/images/testing-19.PNG|alt=Design-Process]]
 
 We also had prepared a System usability scale questionnaire to capture their responses. 
 
